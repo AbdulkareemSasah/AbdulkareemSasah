@@ -1,13 +1,3 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@layer components {
-  .nav-item {
-    @apply font-bold dark:hover:bg-dark-tremor-brand-faint  dark:text-dark-tremor-background-emphasis px-3 py-1 rounded-tremor-small transition-colors duration-200;
-  }
-  .nav-item.active {
-    @apply font-bold 
-    bg-dark-tremor-brand-subtle text-dark-tremor-content-emphasis;
-  }
-}

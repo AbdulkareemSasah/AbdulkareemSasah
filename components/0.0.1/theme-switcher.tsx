@@ -1,9 +1,11 @@
 "use client";
+import { Button } from "@nextui-org/react";
+import { MoonIcon, SunIcon } from "lucide-react";
 import React, { useState } from "react";
 
 type Props = {};
 
-export default function ThemeSwitcher({}: Props) {
+export function ThemeSwitcher({}: Props) {
   const [theme, setTheme] = useState("dark");
   const switchTheme = () => {
     if (document.documentElement.classList.contains("dark")) {
@@ -18,11 +20,17 @@ export default function ThemeSwitcher({}: Props) {
     }
   };
   return (
-    <button
-      type="button"
-      className="text-tremor-background-emphasis dark:text-dark-tremor-content-strong"
+    <Button
+      isIconOnly
+      color="default"
+      variant="ghost"
+      className="rounded-full border-none"
       onClick={() => switchTheme()}>
-      {theme}
-    </button>
+      {theme === "dark" ? (
+        <MoonIcon className="transition-opacity duration-300" />
+      ) : (
+        <SunIcon className="transition-opacity duration-300" />
+      )}
+    </Button>
   );
 }
