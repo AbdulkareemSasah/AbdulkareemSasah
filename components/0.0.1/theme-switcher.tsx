@@ -9,7 +9,6 @@ export function ThemeSwitcher({}: Props) {
   const [theme, setTheme] = useState("dark");
   const switchTheme = () => {
     if (document.documentElement.classList.contains("dark")) {
-      console.log(1);
       document.documentElement.classList.remove("dark");
       document.documentElement.classList.add("light");
       setTheme("dark");

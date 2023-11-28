@@ -12,14 +12,14 @@ function Nav({}: Props) {
       <ul className="flex gap-4 items-center">
         {navItems.map((item, index) => (
           <li
-            key={item.id}
+            key={item.href}
             className={`nav-item ${
-              visibleSection === item.id
+              visibleSection === item.href
                 ? "active order-first"
-                : visibleSection === navItems[index - 1]?.id ||
-                  (navItems[-1]?.id && "order-2")
+                : visibleSection === navItems[index - 1]?.href ||
+                  (navItems[-1]?.href && "order-2")
             }`}>
-            {item.title}
+            {item.label}
           </li>
         ))}
       </ul>

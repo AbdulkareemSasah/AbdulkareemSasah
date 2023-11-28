@@ -1,29 +1,27 @@
+import { HeroProps } from "@/types";
 import { Button, Image, Link } from "@nextui-org/react";
-
-export function Hero() {
+type Props = {
+  linkToChat: string;
+} & HeroProps;
+export function Hero({ title, description, img, linkToChat }: Props) {
   return (
-    <div className="w-full lg:h-screen bg-gradient-to-br from-transparent via-primary-50 to-transparent grid grid-cols-1 lg:grid-cols-2">
+    <section
+      id="home"
+      className="w-full lg:h-screen bg-gradient-to-br from-transparent via-primary-50 to-transparent grid grid-cols-1 lg:grid-cols-2">
       <div className="flex flex-col justify-center gap-y-10 items-center h-full px-6">
         <h1 className="text-6xl text-center lg:text-start h-fit leading-relaxed font-extrabold">
-          مرحبًا بك في عالم تطوير الويب الخاص بي!
+          {title}
         </h1>
-        <p className="text-center lg:text-start">
-          أنا مطور ويب ملتزم بإنشاء تجارب مستخدم استثنائية ومواقع ويب مبتكرة.
-          أسعى دائمًا لتقديم الحلول التقنية الفعّالة والجذابة.
-        </p>
+        <p className="text-center lg:text-start">{description}</p>
         <div className="flex justify-center lg:justify-start w-full content-center">
-          <Button
-            as={Link}
-            color="primary"
-            target="_blank"
-            href="https://wa.me/967772690663">
+          <Button as={Link} color="primary" target="_blank" href={linkToChat}>
             تواصل معي
           </Button>
         </div>
       </div>
       <div className="flex items-center h-full p-12 justify-center lg:overflow-hidden">
-        <Image className="h-fit w-fit" src="/hero.svg" alt="عبدالكريم صعصعه " />
+        <Image className="h-fit w-fit" src={img} alt={title} />
       </div>
-    </div>
+    </section>
   );
 }

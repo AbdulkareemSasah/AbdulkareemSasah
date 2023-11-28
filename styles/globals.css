@@ -1,3 +1,9 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-l text-transparent bg-clip-text from-primary-400 via-cyan-600 to-primary-400;
+  }
+}

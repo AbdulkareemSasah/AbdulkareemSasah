@@ -706,3 +706,32 @@ export const Community = ({ color = "white" }: Props) => {
     </svg>
   );
 };
+
+export const iconsTable: {
+  [key: string]: React.ReactElement;
+} = {
+  DiscordIcon: <DiscordIcon />,
+  TwitterIcon: <TwitterIcon />,
+  GithubIcon: <GithubIcon />,
+  MoonFilledIcon: <MoonFilledIcon />,
+  SunFilledIcon: <SunFilledIcon />,
+  HeartFilledIcon: <HeartFilledIcon />,
+  SearchIcon: <SearchIcon />,
+  NextUILogo: <NextUILogo />,
+  ChevronDown: <ChevronDown />,
+  Lock: <Lock />,
+  Activity: <Activity />,
+  Flash: <Flash />,
+  Server: <Server />,
+  TagUser: <TagUser />,
+  Scale: <Scale />,
+  MailIcon: <MailIcon />,
+  EyeSlashFilledIcon: <EyeSlashFilledIcon />,
+  EyeFilledIcon: <EyeFilledIcon />,
+  PlusIcon: <PlusIcon />,
+  VerticalDotsIcon: <VerticalDotsIcon />,
+  ChevronDownIcon: <ChevronDownIcon />,
+  DotsIcon: <DotsIcon />,
+  ExportIcon: <ExportIcon />,
+  Community: <Community />,
+};
