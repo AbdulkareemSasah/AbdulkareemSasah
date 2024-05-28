@@ -9,14 +9,14 @@ export const navItems: NavItemProps[] = [
         label: "المهارات",
         href: "#skills",
     },
-    {
-        label: "الميزات",
-        href: "#advantages",
-    },
-    {
-        label: "المشاريع",
-        href: "#projects",
-    },
+    // {
+    //     label: "الميزات",
+    //     href: "#advantages",
+    // },
+    // {
+    //     label: "المشاريع",
+    //     href: "#projects",
+    // },
     {
         label: "الخدمات",
         href: "#services",

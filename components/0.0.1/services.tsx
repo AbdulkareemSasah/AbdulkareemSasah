@@ -4,7 +4,7 @@ import { ServicesProps } from "@/types";
 
 export function Services({ title, services }: ServicesProps) {
   return (
-    <section id="services max-w-md">
+    <section id="services">
       <div className="text-3xl text-center text-foreground-700 text-extrabold py-5 px-2">
         {title}
       </div>
