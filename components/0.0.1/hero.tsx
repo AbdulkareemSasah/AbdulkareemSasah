@@ -7,7 +7,7 @@ export function Hero({ title, description, img, linkToChat }: Props) {
   return (
     <section
       id="home"
-      className="w-full lg:h-screen bg-gradient-to-br from-transparent via-primary-50 to-transparent grid grid-cols-1 lg:grid-cols-2">
+      className="w-full mt-5 lg:h-screen bg-gradient-to-br from-transparent via-primary-50 to-transparent grid grid-cols-1 lg:grid-cols-2">
       <div className="flex flex-col justify-center gap-y-10 items-center h-full px-6">
         <h1 className="text-6xl text-center lg:text-start h-fit leading-relaxed font-extrabold">
           {title}
