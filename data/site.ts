@@ -6,6 +6,10 @@ export const navItems: NavItemProps[] = [
         href: "#home",
     },
     {
+        label: "الخدمات",
+        href: "#services",
+    },
+    {
         label: "المهارات",
         href: "#skills",
     },
@@ -17,10 +21,7 @@ export const navItems: NavItemProps[] = [
     //     label: "المشاريع",
     //     href: "#projects",
     // },
-    {
-        label: "الخدمات",
-        href: "#services",
-    },
+
 ]
 
 export const socialLinks: SocialLinkProps[] = [
