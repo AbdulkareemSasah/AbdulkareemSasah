@@ -28,13 +28,10 @@ export function Navbar({ name, navItems, linkToChat }: Props) {
             isActive={visibleSection === navItem.href}
             key={navItem.label}>
             <Link
-              color={visibleSection === navItem.href ? "primary" : "foreground"}
-              href={navItem.href}
-              className={
-                visibleSection === navItem.href
-                  ? "bg-primary-800/30 p-2 rounded-lg"
-                  : ""
-              }>
+              color={
+                `#${visibleSection}` === navItem.href ? "primary" : "foreground"
+              }
+              href={navItem.href}>
               {navItem.label}
             </Link>
           </NavbarItem>

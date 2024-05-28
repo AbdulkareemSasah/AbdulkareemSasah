@@ -21,7 +21,7 @@ export type SkillsProps = {
 
 export type ServiceProps = {
     title: string
-    img: string
+    img?: string
     description: string
 }
 

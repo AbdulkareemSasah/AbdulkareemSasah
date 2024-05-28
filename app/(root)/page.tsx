@@ -11,9 +11,7 @@ export default function Home() {
   return (
     <main>
       <Hero linkToChat={global.linkToChat} {...hero} />
-      <Advantages {...advantages} />
       <Skills {...skills} />
-      <Projects {...projects} />
       <Services {...services} />
     </main>
   );

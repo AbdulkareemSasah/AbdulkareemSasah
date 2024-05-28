@@ -24,10 +24,6 @@ export const navItems: NavItemProps[] = [
 ]
 
 export const socialLinks: SocialLinkProps[] = [
-    {
-        href: "",
-        icon: "DiscordIcon"
-    }
 ]
 
 export const global = {
