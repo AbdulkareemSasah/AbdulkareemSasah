@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 👨‍💻 مرحباً، أنا عبدالكريم صعصعة (AbdulKareem Sasaah)
 
-## Getting Started
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=AbdulKareem%20Sasaah&fontSize=50&animation=fadeIn" />
+</div>
 
-First, run the development server:
+## 🏗️ مهندس مدني | 💻 مطور برمجيات | ⚙️ أتمتة الأعمال الهندسية
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+أنا مهندس مدني متخصص في التصميم الإنشائي والمعماري، أعمل على تحويل الأفكار إلى واقع سواء في المباني أو في العالم الرقمي. قمت بتطوير مهاراتي البرمجية لأبني مواقع ويب وأدوات برمجية متخصصة تهدف إلى أتمتة وتسريع العمل الهندسي، خصوصاً باستخدام برامج مثل AutoCAD و Revit.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🛠️ ما الذي أقوم به؟
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **الهندسة الإنشائية والمعمارية:** تصميم الفلل والمباني السكنية والتجارية، وتصميم الواجهات المعمارية (بما في ذلك الطراز النجدي).
+- **تطوير البرمجيات:** بناء تطبيقات ويب حديثة وذات أداء عالي.
+- **أتمتة الأعمال الهندسية:** برمجة أدوات مخصصة لبرامج الهندسة لتقليل العمل الروتيني وتوفير الوقت (Revit API & AutoCAD API).
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+---
 
-## Learn More
+### 💻 المهارات التقنية والبرمجية
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,python,cs,react,nextjs,tailwind,django,prisma" />
+  </a>
+</p>
 
-To learn more about Next.js, take a look at the following resources:
+- **اللغات:** JavaScript, TypeScript, Python, C#
+- **الواجهات الأمامية:** React, Next.js, TailwindCSS
+- **الواجهات الخلفية:** Django, Prisma, NextAuth
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 📐 المهارات الهندسية
+- التصميم والتحليل الإنشائي الخرساني
+- تخطيط ودراسة المساقط المعمارية وتصميم الواجهات
+- نمذجة معلومات البناء (BIM) وحساب الكميات
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+### 📊 إحصائيات GitHub
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AbdulkareemSasah&show_icons=true&theme=radical&locale=en" alt="إحصائيات عبدالكريم" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulkareemSasah&layout=compact&theme=radical&locale=en" alt="أكثر اللغات استخداماً" height="150" />
+</div>
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+<br/>
+
+<p align="center">
+  <i>"من التصميم الإنشائي للخرسانة، إلى بناء وتصميم الأكواد البرمجية."</i>
+</p>
